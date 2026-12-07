@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: #F7F6F2;
+  --bg-module: #FFFFFF;
+  --bg-preset-panel: #FBFAF9;
+  --bg-dark-panel: #26272A;
+  --bg-wave-canvas: #27292D;
+  --bg-patchbay: #26282B;
+  --bg-lab: #1C1D20;
+  --bg-pad: #FAFAFA;
+
+  --ink-primary: #181816;
+  --ink-muted: #686868;
+  --ink-secondary: #7D7D7D;
+  --ink-inactive: #A2A2A2;
+
+  --border-hairline: #D8D6CE;
+  --border-preset: #BFBFBF;
+  --border-panel: #C8C8C8;
+  --border-input: #CCCCCC;
+  --border-grid: #DCDCDC;
+
+  --signal-orange: #D94E1F;
+  --signal-rec: #E04B1A;
+  --signal-active: #E64D1C;
+  --signal-handle: #E8481C;
+  --signal-cable: #E25725;
+  --signal-contour: #C95D37;
+
+  --status-teal: #0F766E;
+  --status-verified: #178E8B;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-ibm-sans), "IBM Plex Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.font-mono-tabular {
+  font-family: var(--font-ibm-mono), "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.module-card {
+  background: var(--bg-module);
+  border: 1px solid var(--border-hairline);
+  border-radius: 14px;
+}
+
+.xy-grid-bg {
+  background-color: var(--bg-pad);
+  background-image:
+    linear-gradient(to right, rgba(24, 24, 22, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(24, 24, 22, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
