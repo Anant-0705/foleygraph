@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.env
+.env.local
+.env.*.local
+brag-output*/
+*.mp4
+*.mov
+*.wav
+*.mp3
+.vercel
+juice.html
+ui_verified.png
